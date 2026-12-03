@@ -1,38 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-04",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-01T10:58:42.524876+00:00",
+  "generatedAt": "2026-12-03T21:37:07.424390+00:00",
   "status": "partial",
   "sourceStatus": {
     "bls": "unavailable",
     "fed": "ok",
     "earnings": "ok"
   },
-  "events": [
-    {
-      "id": "earnings-mrvl-2026-12-01",
-      "date": "2026-12-01",
-      "time": "미국 장후",
-      "importance": "medium",
-      "category": "주요 실적",
-      "title": "MRVL 실적",
-      "detail": "Marvell Technology, Inc.",
-      "impact": "미국 업종 및 국내 관련주 투자심리",
-      "source": "Nasdaq",
-      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-01"
-    },
-    {
-      "id": "earnings-bhp-2026-12-01",
-      "date": "2026-12-01",
-      "time": "시간 미정",
-      "importance": "medium",
-      "category": "주요 실적",
-      "title": "BHP 실적",
-      "detail": "BHP Group Limited",
-      "impact": "미국 업종 및 국내 관련주 투자심리",
-      "source": "Nasdaq",
-      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-01"
-    }
-  ]
+  "events": []
 }
