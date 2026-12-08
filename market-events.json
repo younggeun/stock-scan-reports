@@ -1,13 +1,26 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-07T02:53:59.467559+00:00",
+  "generatedAt": "2026-12-08T07:18:02.819419+00:00",
   "status": "partial",
   "sourceStatus": {
     "bls": "unavailable",
     "fed": "ok",
     "earnings": "ok"
   },
-  "events": []
+  "events": [
+    {
+      "id": "earnings-bhp-2026-12-08",
+      "date": "2026-12-08",
+      "time": "시간 미정",
+      "importance": "medium",
+      "category": "주요 실적",
+      "title": "BHP 실적",
+      "detail": "BHP Group Limited",
+      "impact": "미국 업종 및 국내 관련주 투자심리",
+      "source": "Nasdaq",
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-08"
+    }
+  ]
 }
