@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-08T07:18:02.819419+00:00",
+  "generatedAt": "2026-12-09T06:08:48.259332+00:00",
   "status": "partial",
   "sourceStatus": {
     "bls": "unavailable",
@@ -11,16 +11,40 @@
   },
   "events": [
     {
-      "id": "earnings-bhp-2026-12-08",
-      "date": "2026-12-08",
-      "time": "시간 미정",
-      "importance": "medium",
+      "id": "fed-fomc-2026-12-09-04:00",
+      "date": "2026-12-10",
+      "time": "04:00",
+      "importance": "high",
+      "category": "연준",
+      "title": "FOMC 일정",
+      "detail": "FOMC Meeting",
+      "impact": "금리·달러·글로벌 증시 전반",
+      "source": "Federal Reserve",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "id": "fed-fomc-2026-12-09-04:30",
+      "date": "2026-12-10",
+      "time": "04:30",
+      "importance": "high",
+      "category": "연준",
+      "title": "FOMC 일정",
+      "detail": "FOMC Press Conference",
+      "impact": "금리·달러·글로벌 증시 전반",
+      "source": "Federal Reserve",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "id": "earnings-avgo-2026-12-09",
+      "date": "2026-12-09",
+      "time": "미국 장후",
+      "importance": "high",
       "category": "주요 실적",
-      "title": "BHP 실적",
-      "detail": "BHP Group Limited",
-      "impact": "미국 업종 및 국내 관련주 투자심리",
+      "title": "AVGO 실적",
+      "detail": "Broadcom Inc. · EPS 예상 $3.45",
+      "impact": "국내 반도체 대형주·장비주 투자심리",
       "source": "Nasdaq",
-      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-08"
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-09"
     }
   ]
 }
