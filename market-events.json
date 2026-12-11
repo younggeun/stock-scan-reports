@@ -1,26 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-10T09:59:19.337413+00:00",
+  "generatedAt": "2026-12-11T11:10:03.088572+00:00",
   "status": "partial",
   "sourceStatus": {
     "bls": "unavailable",
     "fed": "ok",
     "earnings": "ok"
   },
-  "events": [
-    {
-      "id": "earnings-cost-2026-12-10",
-      "date": "2026-12-10",
-      "time": "미국 장후",
-      "importance": "medium",
-      "category": "주요 실적",
-      "title": "COST 실적",
-      "detail": "Costco Wholesale Corporation",
-      "impact": "미국 업종 및 국내 관련주 투자심리",
-      "source": "Nasdaq",
-      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-10"
-    }
-  ]
+  "events": []
 }
