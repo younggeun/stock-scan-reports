@@ -1,13 +1,26 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-11T11:10:03.088572+00:00",
-  "status": "partial",
+  "generatedAt": "2026-12-14T09:42:47.687809+00:00",
+  "status": "confirmed",
   "sourceStatus": {
-    "bls": "unavailable",
+    "bls": "ok",
     "fed": "ok",
     "earnings": "ok"
   },
-  "events": []
+  "events": [
+    {
+      "id": "earnings-orcl-2026-12-14",
+      "date": "2026-12-14",
+      "time": "미국 장후",
+      "importance": "medium",
+      "category": "주요 실적",
+      "title": "ORCL 실적",
+      "detail": "Oracle Corporation",
+      "impact": "미국 업종 및 국내 관련주 투자심리",
+      "source": "Nasdaq",
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-14"
+    }
+  ]
 }
