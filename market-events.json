@@ -1,13 +1,38 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-16T09:39:13.010904+00:00",
+  "generatedAt": "2026-12-17T01:56:19.980583+00:00",
   "status": "confirmed",
   "sourceStatus": {
     "bls": "ok",
     "fed": "ok",
     "earnings": "ok"
   },
-  "events": []
+  "events": [
+    {
+      "id": "earnings-mu-2026-12-17",
+      "date": "2026-12-17",
+      "time": "미국 장후",
+      "importance": "high",
+      "category": "주요 실적",
+      "title": "MU 실적",
+      "detail": "Micron Technology, Inc. · EPS 예상 $38.22",
+      "impact": "국내 반도체 대형주·장비주 투자심리",
+      "source": "Nasdaq",
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-17"
+    },
+    {
+      "id": "earnings-acn-2026-12-17",
+      "date": "2026-12-17",
+      "time": "미국 장전",
+      "importance": "medium",
+      "category": "주요 실적",
+      "title": "ACN 실적",
+      "detail": "Accenture plc",
+      "impact": "미국 업종 및 국내 관련주 투자심리",
+      "source": "Nasdaq",
+      "sourceUrl": "https://api.nasdaq.com/api/calendar/earnings?date=2026-12-17"
+    }
+  ]
 }
